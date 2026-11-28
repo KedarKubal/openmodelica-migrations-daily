@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/QuarterCar.mo");
+simulate(QuarterCar, startTime=0, stopTime=5, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f QuarterCar_res.csv result.csv");

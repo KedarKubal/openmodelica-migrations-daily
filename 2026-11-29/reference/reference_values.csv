@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time_travel,travel,,1.451,10,paper Table (passive suspension travel under road disturbance)
+overshoot_travel,travel,,0.0387,15,paper Table (passive, approx read)
+steady_travel,travel,4.0,0.0,5,hand calc / paper equilibrium
