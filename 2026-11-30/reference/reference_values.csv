@@ -1,0 +1,8 @@
+quantity,variable,time_s,value,tolerance_pct,source
+rise_time_s,F,0.072,0.072,10,paper text Fig.3 approx. rise time 0.072s before PID
+settling_time_s,F,0.075,0.075,10,paper text Fig.3 adjust time 0.075s before optimization
+overshoot_pct,F,0.05,4.9,20,paper text overshoot 4.9% before PID
+steady_state_force_N,F,1.0,13500,5,paper text target load 13500 N (approx single)
+optimized_rise_s,F,0.071,0.071,10,paper text after PID rise 0.071s
+optimized_settling_s,F,0.073,0.073,10,paper text after PID adjust 0.073s
+optimized_overshoot_pct,F,0.05,2.0,30,paper text after PID overshoot 2%
