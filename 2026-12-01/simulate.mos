@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/DCMotorClosedLoop.mo");
+simulate(DCMotorClosedLoop, startTime=0, stopTime=5, method="dassl", tolerance=1e-4, outputFormat="csv");
+print(getErrorString());
+system("mv -f DCMotorClosedLoop_res.csv result.csv");

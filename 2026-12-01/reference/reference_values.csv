@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_omega,omega,,0.8858,5,Table 2 / Fig. 4 text (closed-loop SS)
+settling_time_omega,omega,,0.868,5,Table 2 (settling time, 2% band)
+rise_time_omega,omega,,0.797,5,Table 2 (rise time)
