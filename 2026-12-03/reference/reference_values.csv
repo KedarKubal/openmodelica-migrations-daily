@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time,y,4.5,4.5,5,Table 4 Scenario 1 optimal PID (settling time 4.5 s)
+steady_state,y,20,0.05,1,Scenario 1 setpoint (exact)
+peak_value,y,0.5,0.0795,10,Table 4 overshoot 59% of 0.05 m (peak time ~0.5 s, approx from text)
