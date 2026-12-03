@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time,theta,0.32,0.32,10,Table III PID settling time (sec); gains ASSUMPTION
+steady_state,theta,2.0,1.0,1,Table III SS error 0 for unit step ASSUMPTION
+peak_value,theta,0.09,1.5613,15,Table III PID overshoot 56.13% approx peak; gains ASSUMPTION

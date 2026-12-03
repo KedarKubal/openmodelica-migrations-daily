@@ -1,0 +1,4 @@
+loadFile("model/DCServoPositionPID.mo");
+simulate(DCServoPositionPID, startTime=0, stopTime=2, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f DCServoPositionPID_res.csv result.csv");
