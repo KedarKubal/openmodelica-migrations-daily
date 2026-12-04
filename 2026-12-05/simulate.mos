@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/SphericalTankLevel.mo");
+simulate(SphericalTankLevel, startTime=0, stopTime=20, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f SphericalTankLevel_res.csv result.csv");

@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time_h,h,5.0,5.0,10,"abstract and Table 6 approx; 2% band of final 0.05m; ASSUMPTION controller"
+final_level_h,h,20.0,0.05,5,"steady-state setpoint 5 cm from results; SS error ~0"
+rise_time_h,h,4.0,0.04,20,"abstract: rise time less than 4 s for 5 cm (approx 80% of setpoint)"

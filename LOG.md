@@ -7,3 +7,4 @@
 2026-12-02 | Modeling and simulation of non-linear and hysteresis behavior of magneto-rheological dampers in the example of quarter-car model | MATLAB/Simulink | status=UNVALIDATED | note: passive + Bingham MR quarter-car; SS 0.075m from step; solver ASSUMPTION
 2026-12-03 | Design and Simulation of a Feedback Controller for an Active Suspension System: A Simplified Approach | MATLAB/Simulink | status=UNVALIDATED | note: optimal PID Scenario 1; settling 4.5s peak 59% from Table 4; solver ASSUMPTION
 2026-12-04 | Comparative Analysis of Control Strategies for Position Regulation in DC Servo Motors | MATLAB | status=UNVALIDATED | note: plant Table I exact; PID gains ASSUMPTION (ZN Kcr unpublished); Table III PID metrics
+2026-12-05 | Design and Performance Analysis of Level Control Strategies in a Nonlinear Spherical Tank | MATLAB/Simulink | status=UNVALIDATED | note: nonlinear plant eq7 + ASSUMPTION PI; targets from abstract ~5s settling <4s rise SS=0.05m
