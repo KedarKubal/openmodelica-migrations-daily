@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/SOPDT_PID.mo");
+simulate(SOPDT_PID, startTime=0, stopTime=50, method="dassl", tolerance=1e-6, outputFormat="csv", numberOfIntervals=500);
+getErrorString();
+system("mv -f SOPDT_PID_res.csv result.csv");

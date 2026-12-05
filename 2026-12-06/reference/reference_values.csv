@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state,y,50,1.0,5,paper closed-loop SS=1 for unit step (integral action)
+settling_time,y,8.2,8.2,15,"paper estimate ts < 4.1*theta=8.2 s for Kp2, Example 2, 2% band"
+overshoot,y,10,0.02,50,"paper: overshoot remains smaller than 2% error band for Kp2"
