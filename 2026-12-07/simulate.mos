@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/CoupledTanksPID.mo");
+simulate(CoupledTanksPID, startTime=0, stopTime=50, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f CoupledTanksPID_res.csv result.csv");
