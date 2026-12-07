@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/WaterHydraulicCylinder.mo");
+simulate(WaterHydraulicCylinder, startTime=0, stopTime=10, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f WaterHydraulicCylinder_res.csv result.csv");
