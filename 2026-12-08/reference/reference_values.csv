@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time_to_stroke,x,0.4,0.08,10,text accompanying Figs. 3-4 (piston working in place at 0.4 s); stroke ASSUMPTION
+final_velocity,v,10,0,5,implied by locking (steady after 0.4 s)
+simulation_horizon,time,10,10,0,paper text (simulation time is 10 s)
