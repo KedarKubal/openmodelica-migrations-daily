@@ -11,3 +11,4 @@
 2026-12-06 | Tuning a PI/PID Controller with Direct Synthesis to Obtain a Non-Oscillatory Response of Time-Delayed Systems | MATLAB/Simulink | status=UNVALIDATED | note: SOPDT Example 2 + ideal PID Kp2; estimates from paper formulas; solver ASSUMPTION
 2026-12-07 | PID Controller Design for Two Tanks Liquid Level Control System Using Matlab | MATLAB/Simulink | status=UNVALIDATED | note: interacting tanks TF Table1 exact + PID gains from text; settling~20s reach~12s; solver ASSUMPTION
 2026-12-08 | Modeling and Simulation of the Water Hydraulic Cylinder System Based on AMESim | AMESim | status=UNVALIDATED | note: piston dynamics Eq.1 + Table 1; 0.4 s timing from text; force/stroke ASSUMPTION
+2026-12-09 | Auto-Regression Model-Based Off-Line PID Controller Tuning: An Adaptive Strategy for DC Motor Control | MATLAB/Simulink | status=UNVALIDATED | note: simplified first-order plant + paper PID gains; SS 240 rad/s settling 0.2s from text/Fig.8; params ASSUMPTION

@@ -1,0 +1,3 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_speed,omega,-1,240.0,5,paper text and Fig.8 approx. (240 rad/s at 9V equiv.)
+settling_time,omega,0.2,0.2,5,paper text (approx. 0.2 s)
