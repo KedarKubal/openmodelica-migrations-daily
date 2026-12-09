@@ -1,0 +1,3 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_height,h,3000,0.2,5,ASSUMPTION setpoint (integral action implies zero error)
+overshoot_peak,h,peak,0.252,10,text: PID1 overshoot 26% + ASSUMPTION setpoint 0.2 m

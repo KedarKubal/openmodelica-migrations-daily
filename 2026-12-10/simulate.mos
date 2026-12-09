@@ -1,0 +1,4 @@
+loadModel(WaterTankPID);
+simulate(WaterTankPID, startTime=0, stopTime=3000, method="dassl", tolerance=1e-6, outputFormat="csv");
+system("mv -f WaterTankPID_res.csv result.csv");
+print(getErrorString());
