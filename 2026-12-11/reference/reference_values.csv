@@ -1,0 +1,3 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time,theta,13.16,13.16,5,abstract/text unit step disturbance first system
+peak_overshoot_pct,theta, ,11.6,5,abstract/text unit step disturbance first system

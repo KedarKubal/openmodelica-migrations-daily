@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/PropellerPendulumPID.mo");
+simulate(PropellerPendulumPID, startTime=0, stopTime=20, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f PropellerPendulumPID_res.csv result.csv");
