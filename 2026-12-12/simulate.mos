@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/MassDamperPID.mo");
+simulate(MassDamperPID, startTime=0, stopTime=0.3, method="dassl", tolerance=1e-6, outputFormat="csv", numberOfIntervals=3000);
+system("mv -f MassDamperPID_res.csv result.csv");
+getErrorString();

@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time_s,pos,,0.057,5,paper text Fig.9 / Sec.4.1: 57 ms (1% criterion)
+peak_overshoot_pct,pos,,0.55,20,paper text Fig.9: 0.55% percentage peak overshoot
+steady_state,pos,0.3,1.0,1,paper: zero steady-state error, settles at 1
