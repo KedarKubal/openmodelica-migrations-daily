@@ -1,0 +1,3 @@
+quantity,variable,time_s,value,tolerance_pct,source
+rise_time_piston,x,0.158,0.01,5,abstract/simulation at 6000 r/min, approx full stroke
+steady_state_speed,omega,1.0,628.3,5,ASSUMPTION 6000 r/min = 628 rad/s
