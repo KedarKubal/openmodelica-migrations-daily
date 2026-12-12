@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/MiniatureEHA.mo");
+simulate(MiniatureEHA, startTime=0, stopTime=1.0, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f MiniatureEHA_res.csv result.csv");
