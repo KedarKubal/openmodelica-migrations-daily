@@ -1,0 +1,6 @@
+loadModel(Modelica);
+loadFile("model/BuckBoostIntegralControl.mo");
+simulate(BuckBoostIntegralControl, startTime=0, stopTime=0.05, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f BuckBoostIntegralControl_res.csv result.csv");
+getErrorString();

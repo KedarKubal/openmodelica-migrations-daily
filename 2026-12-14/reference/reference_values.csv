@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+ss_voltage,vO,0.04,-12,5,"Table 3 / abstract: regulated to -12 V"
+settling_time,vO,0.05,0.0055,15,"Table 3: settling time 5.5 ms for VI step 28->23 V"
+overshoot_pct,vO,0.02,3.5,30,"Table 3: max overshoot 3.5% for VI step 28->23 V"
