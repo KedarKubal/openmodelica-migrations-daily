@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time,y,,6.0746,5,text section 4.1 Z-N front dynamic stability adjustment time
+peak,y,,1.0938,5,text section 4.1 Z-N front max overshoot 9.38% (ASSUMPTION unit step)
+steady_state,y,20,1.0,1,hand calculation: type-1 plant + integral action => zero SS error
