@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_speed,omega,2.0,406.7,5,hand calc from SS eqs consistent with Fig.11 trend
+steady_state_current,ia,2.0,0.387,5,hand calc from SS eqs
+peak_current_approx,ia,0.01,35.0,15,read from Fig.11(a) approx early transient
