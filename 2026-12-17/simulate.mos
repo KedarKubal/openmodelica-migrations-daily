@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/AVRPID.mo");
+simulate(AVRPID, startTime=0, stopTime=2, method="dassl", tolerance=1e-6, outputFormat="csv");
+system("mv -f AVRPID_res.csv result.csv");
+getErrorString();
