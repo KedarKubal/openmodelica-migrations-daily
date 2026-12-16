@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_voltage,Vg,-1,1.0,1,hand calculation: integral action ensures zero steady-state error for step input
+settling_time_s,Vg,-1,0.612,5,Table 3 NO-PID settling time (2% band implied)
+peak_voltage,Vg,-1,1.0622,5,Table 3 NO-PID overshoot reported as 1.0622 p.u.
