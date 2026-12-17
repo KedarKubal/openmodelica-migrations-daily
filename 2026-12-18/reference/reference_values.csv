@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_voltage,vC,0.05,4.971,5,Table 2 R=10 Omega
+peak_voltage,vC,,5.3,5,"text page ~4.2 approx from Fig.7"
+settling_time_s,vC,,0.010,10,"text: reaches steady state within 10ms"
