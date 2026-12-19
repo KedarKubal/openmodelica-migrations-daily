@@ -1,0 +1,3 @@
+quantity,variable,time_s,value,tolerance_pct,source
+reach_time,pos,,2.35,10,text: after parameter optimization the system reaches the target value at 2.35 s (Fig.6 description)
+steady_state,pos,5.0,0.05,5,ASSUMPTION setpoint
