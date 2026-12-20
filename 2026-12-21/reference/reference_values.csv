@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_voltage,v,-1,12.0,5,abstract text SS 12.000 V
+settling_time_s,v,-1,0.00383,10,abstract text settling time 3.83 ms
+overshoot_pct,v,-1,0.01,50,abstract text overshoot 0.01 percent
