@@ -1,0 +1,4 @@
+loadFile("model/BuckFilteredPID.mo");
+simulate(BuckFilteredPID, startTime=0, stopTime=0.02, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f BuckFilteredPID_res.csv result.csv");
