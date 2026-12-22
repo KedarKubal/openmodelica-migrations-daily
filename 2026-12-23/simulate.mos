@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/MassSpringDamper.mo");
+simulate(MassSpringDamper, startTime=0, stopTime=20, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f MassSpringDamper_res.csv result.csv");

@@ -1,0 +1,3 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_displacement,x,20,0.0005,5,Table 2 params + Eq. 18 / Final Value Theorem (F/k)
+settling_time_2pct,x,,0.04,20,Hand calc overdamped approx (zeta~6.78, omega_n~129); paper does not tabulate exact plant settling
