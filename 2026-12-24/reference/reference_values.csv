@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time_h,h,,20.0,5,Table 3 / text: Dahlin controller setting time Ts=20 s
+overshoot_pct,h,,0.0,5,Table 3 / text: overshoot 0 for Dahlin
+steady_state_h,h,100.0,1.0,1,text: steady-state error 0; setpoint ASSUMPTION=1
