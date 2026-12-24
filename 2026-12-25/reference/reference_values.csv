@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+overshoot,x, ,13.67,10,Table 2 at 20C PI controller (text)
+steady_state_error,x,5,0,5,Table 2 SS error 0% for PI at 20C
+settling_time,x, ,2.0,20,approx from Fig. 14 description, ASSUMPTION

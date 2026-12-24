@@ -1,0 +1,5 @@
+loadModel(Modelica);
+loadFile("model/FMUSpoolPI.mo");
+simulate(FMUSpoolPI, startTime=0, stopTime=5, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f FMUSpoolPI_res.csv result.csv");
