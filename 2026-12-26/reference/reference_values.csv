@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time,Q,,0.76,5,Table 7 low-flow PSO-Fuzzy-PID
+overshoot_pct,Q,,0.1,5,Table 7 low-flow PSO-Fuzzy-PID
+steady_state,Q,,0.0006667,5,setpoint 40 L/min converted; abstract SS error ~0
