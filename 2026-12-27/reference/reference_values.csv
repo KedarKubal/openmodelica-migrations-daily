@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time_s,Y,,1.45,10,Table 3 PID Adjusted Time for 3-5s step (approx 0.1 to 0.2)
+overshoot_pct,Y,,4.1,20,Table 3 PID Overshoot 4.1%
+steady_state_m,Y,5.0,0.2,5,step reference 0.2 m (3-5s interval equivalent)
