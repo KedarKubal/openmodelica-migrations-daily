@@ -1,0 +1,4 @@
+loadFile("model/RotaryInvertedPendulum.mo");
+simulate(RotaryInvertedPendulum, startTime=0, stopTime=10, method="dassl", tolerance=1e-6, outputFormat="csv");
+getErrorString();
+system("mv -f RotaryInvertedPendulum_res.csv result.csv");

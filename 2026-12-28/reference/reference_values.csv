@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+pendulum_settling_time,q2,,6.09,5,"Section 6.2 text: FL-RL settling time 6.09 s (approx for our PD; flagged)"
+arm_final_angle,q1,10,0,5,"ASSUMPTION steady-state 0 for regulation"
+pendulum_final_angle,q2,10,0,5,"Upright regulation target"
