@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_speed_rad_s,omega,1.0,104.72,5,ASSUMPTION based on 1000 rpm step; paper reports near-zero SS error
+overshoot_pct,omega,0.1,0.45,10,"paper text: 0.452% overshoot at 1000 rpm for adaptive; approx for fixed"
+settling_time_s,omega,settling,0.15,20,"approx from rise time 0.036s reported; paper Sec.3.1"
