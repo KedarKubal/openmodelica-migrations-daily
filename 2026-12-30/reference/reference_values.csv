@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+settling_time_omega,omega,,0.306,5,text: 2% settling time 0.306 s
+overshoot_pct,omega,,8.17,10,text: approximately 8.17% maximum overshoot
+steady_state_omega,omega,2.0,1.0,1,text: negligible steady-state tracking error (unit step ASSUMPTION)
