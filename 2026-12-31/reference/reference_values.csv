@@ -1,0 +1,3 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_temperature,T_out,100,305,5,ASSUMPTION based on energy balance; paper results in figures not numerically extracted
+settling_time,T_out,settling,50,10,ASSUMPTION approx from typical thermal time constant
