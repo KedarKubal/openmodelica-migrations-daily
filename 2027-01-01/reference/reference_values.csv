@@ -1,0 +1,4 @@
+quantity,variable,time_s,value,tolerance_pct,source
+steady_state_speed,omega,10.0,100.0,5,Table 2 PID SS value / text
+settling_time_2pct,omega,,0.843,15,Table 2 PID settling time (approx band ASSUMPTION)
+overshoot_pct,omega,,12.5,20,Table 2 PID max overshoot
